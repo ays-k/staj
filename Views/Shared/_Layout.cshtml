@@ -1,0 +1,188 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SNT YAZILIM VE FİNANSAL TEKNOLOJİLER A.Ş.">
+
+
+    <link rel="shortcut icon" href="~/assets/img/favicon.ico">
+    <link rel="stylesheet" href="~/assets/css/style.css">
+    <link rel="stylesheet" href="~/assets/css/plugins.css">
+    <link rel="stylesheet" href="~/assets/css/colors/sky.css">
+    <link rel="preload" href="~/assets/css/fonts/urbanist.css" as="style" onload="this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css" />
+
+
+</head>
+
+<body>
+    <header class="wrapper bg-light">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light position-sticky top-0 z-index-fixed">
+        <div class="container flex-lg-row flex-nowrap align-items-center">
+
+            <!-- Menü -->
+            <div class="collapse navbar-collapse offcanvas offcanvas-nav offcanvas-start">
+                <ul class="navbar-nav ms-auto d-flex flex-wrap gap-2">
+                    <li class="nav-item"><a class="nav-link" href="/" data-tr="Anasayfa" data-en="Homepage">Anasayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/#about" data-tr="Hakkımızda" data-en="About us">Hakkımızda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/#services" data-tr="Hizmetler" data-en="Services">Hizmetler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/#speciality" data-tr="Uzmanlık Alanlarımız" data-en="Expertise Areas">Uzmanlık Alanlarımız</a></li>
+                </ul>
+            </div>
+
+            <!-- Butonlar -->
+            <div class="navbar-other d-flex ms-auto align-items-center">
+                    <!-- Dil değiştirme butonu -->
+                    <button id="lang-btn" class="btn btn-sm btn-outline-primary rounded-pill me-2">EN</button>
+
+                    <!-- İletişim butonu -->
+                    <a href="/Home/Contact" class="btn btn-sm btn-primary rounded-pill d-none d-md-inline-block"
+                        data-tr="İletişim" data-en="Contact">İletişim</a>
+
+                    <!-- Mobil menü butonu -->
+                    <button class="hamburger offcanvas-nav-btn d-lg-none ms-3"><span></span></button>
+                </div>
+        </div>
+    </nav>
+</header>
+
+
+
+
+    <div style="background: #f9f9f9;">
+        <main role="main" class="pb-3">
+            <div class="page-loader"></div>
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="bg-navy text-inverse">
+        <div class="container py-13 py-md-15">
+            <div class="row gy-6 gy-lg-0">
+                <div class="col-md-4 col-lg-3">
+                    <div class="widget">
+                        <p style="color: white; font-size: 21px;">SNT YAZILIM VE FİNANSAL TEKNOLOJİLER A.Ş.</p>
+                        <p>SNT Yazılım ve Finansal Teknolojiler Anonim Şirketi, İnfo Yatırım Menkul Değerler Anonim
+                            Şirketinin bağlı ortaklığıdır.</p>
+                        <p class="mb-4">© Tüm hakları saklıdır.</p>
+                        <nav class="nav social social-white">
+                            <a target="_blank" href="https://www.instagram.com/sntyazilimtekn/"><i
+                                    class="uil uil-instagram"></i></a>
+                            <a target="_blank"
+                                href="https://www.linkedin.com/company/snt-yaz%C4%B1l%C4%B1m-teknoloji-arge-dan%C4%B1%C5%9Fmanl%C4%B1k-d%C4%B1%C5%9F-ticaret-ltd-%C5%9Fti/?originalSubdomain=tr"><i
+                                    class="uil uil-linkedin"></i></a>
+                            <a target="_blank"
+                                href="https://www.youtube.com/watch?v=APBcWm5TllQ&list=PLb7NT2U1SRuinGOySrjaYVfr5AnyNW7m_&index=2"><i
+                                    class="uil uil-youtube"></i></a>
+                        </nav>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="widget">
+                        <h4 class="widget-title text-white mb-3">Hakkımızda</h4>
+                        <ul class="list-unstyled  mb-0">
+
+                            <li class="nav-item"><a class="nav-link scroll" href="#process">Uzmanlık Alanlarımız</a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link scroll" href="#services">Hizmetlerimiz</a></li>
+                            <li class="nav-item"><a class="nav-link scroll" href="#products">Ürünlerimiz</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="widget">
+                        <h4 class="widget-title text-white mb-3">Şubelerimiz</h4>
+
+                        <address><b>Merkez: </b>Şükrüpaşa Mah. Zübeyde Hanım Cad. Trakya Üniversitesi Teknoloji
+                            Geliştirme Bölgesi No: 3/2 Merkez / EDİRNE</address>
+                        <address><b>İstanbul Şubesi: </b> İnkılap Mahallesi Sokullu Caddesi No:5 Ümraniye/ İSTANBUL
+                        </address>
+                        <address> <b>Ankara Şubesi: </b>Ahi Evran OSB Mahallesi Erkunt Caddesi No: 3/12 Sincan/ ANKARA
+                        </address>
+                        <address><b>Karabük Şubesi: </b>Kılavuzlar Mah. 413. Sk. Karabük Üniversitesi Sosyal Tesis Blok,
+                            No: 8/19 Merkez/ KARABÜK</address>
+                        <a href="mailto:#">info@sntyazilim.com.tr</a><br />
+                        +(90) 542 720 14 16
+                    </div>
+                </div>
+                <div class="col-md-12 col-lg-3">
+                    <div class="widget">
+                        <h4 class="widget-title text-white mb-3">Bize Ulaşın</h4>
+                        <p class="mb-5">"Yenilikler ve fırsatlar için bültenimize abone olun!"</p>
+                        <div class="newsletter-wrapper">
+                            <div id="mc_embed_signup2">
+                                <form
+                                    action="https://elemisfreebies.us20.list-manage.com/subscribe/post?u=aa4947f70a475ce162057838d&amp;id=b49ef47a9a"
+                                    method="post" id="mc-embedded-subscribe-form2" name="mc-embedded-subscribe-form"
+                                    class="validate dark-fields" target="_blank" novalidate>
+                                    <div id="mc_embed_signup_scroll2">
+                                        <div class="mc-field-group input-group form-floating">
+                                            <input type="email" value="" name="EMAIL"
+                                                class="required email form-control" placeholder="Email Address"
+                                                id="mce-EMAIL2">
+                                            <label for="mce-EMAIL2">E-mail</label>
+                                            <input type="submit" value="Gönder" name="subscribe" disabled
+                                                class="btn btn-primary">
+                                        </div>
+                                        <div id="mce-responses2" class="clear">
+                                            <div class="response" id="mce-error-response2" style="display:none"></div>
+                                            <div class="response" id="mce-success-response2" style="display:none"></div>
+                                        </div>
+                                        <div style="position: absolute; left: -5000px;" aria-hidden="true"><input
+                                                type="text" name="b_ddc180777a163e0f9f66ee014_4b1bcfa0bc" tabindex="-1"
+                                                value=""></div>
+                                        <div class="clear"></div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+
+    <script src="~/assets/js/plugins.js"></script>
+    <script src="~/assets/js/theme.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>
+    <script src="~/js/site.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+    <!-- Sayfanın en altında, </body> tag’inden hemen önce -->
+<script>
+const langBtn = document.getElementById('lang-btn');
+let currentLang = 'tr'; // Başlangıç dili Türkçe
+
+langBtn.addEventListener('click', () => {
+    if (currentLang === 'tr') {
+        // İngilizceye çevir
+        document.querySelectorAll('[data-en]').forEach(el => {
+            el.textContent = el.getAttribute('data-en');
+        });
+        currentLang = 'en';
+        langBtn.textContent = 'TR';
+    } else {
+        // Türkçeye geri çevir
+        document.querySelectorAll('[data-tr]').forEach(el => {
+            el.textContent = el.getAttribute('data-tr');
+        });
+        currentLang = 'tr';
+        langBtn.textContent = 'EN';
+    }
+});
+</script>
+
+
+</body>
+
+</html>
